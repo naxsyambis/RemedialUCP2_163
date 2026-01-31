@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Perpustakaan Digital</string>
+    <string name="entry_kamar">Tambah Kamar</string>
+    <string name="detail_kamar">Detail Kamar</string>
+    <string name="edit_kamar">Edit Kamar</string>
+    <string name="save">Simpan</string>
+    <string name="tipe_kamar">Tipe Kamar</string>
+</resources>
